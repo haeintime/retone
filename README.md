@@ -20,4 +20,9 @@ python3 -m http.server 8000
 
 ## 배포
 
-`main` 브랜치 루트를 GitHub Pages 로 서빙합니다.
+GitHub Pages 가 `gh-pages` 브랜치 루트를 서빙합니다. `gh-pages` 는 `main` 과 같은 커밋을 유지합니다.
+
+```bash
+git push origin main
+git branch -f gh-pages main && git push origin gh-pages
+```
